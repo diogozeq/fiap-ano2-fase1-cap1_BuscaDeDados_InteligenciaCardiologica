@@ -1,0 +1,6 @@
+﻿total_linhas=303
+linhas_sem_ausentes=297
+ausentes_ca=4
+ausentes_thal=2
+ca_mediana_utilizada=0
+thal_moda_utilizada=3.0

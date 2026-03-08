@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Logs/temp
+*.log
+*.tmp
+
+# Claude Code config (local)
+.claude/
+
+# Dados brutos (fontes originais, nao fazem parte da entrega)
+Parte 1 - Dados Num*/
+Parte 2 - Dados Textuais*/
+Parte 3 */
+
+# Pasta docs vazia
+docs/
